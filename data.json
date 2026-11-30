@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 02:27",
-  "total": 15,
+  "updated_at": "2026-12-01 06:59",
+  "total": 16,
   "programs": [
     {
       "title": "소진공 지원사업 공고조회 및 신청",
@@ -28,6 +28,24 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.sbiz24.kr/#/extldPbanc"
+    },
+    {
+      "title": "[기타공고]제3회 2026 출판 데이터 마케팅 포럼 <데이터로 보는 2026 출판시장, 2027 출판…새글",
+      "org": "한국출판문화산업진흥원(KPIPA)",
+      "source": "KPIPA",
+      "summary": "",
+      "deadline": null,
+      "days_left": null,
+      "url": "https://www.kpipa.or.kr/p/g1_2/2209"
+    },
+    {
+      "title": "[기타공고]<2026 독서 격차 해소 포럼 「디지털 시대, 모두에게 닿는 독서」 > 개최 안내 및 사…새글",
+      "org": "한국출판문화산업진흥원(KPIPA)",
+      "source": "KPIPA",
+      "summary": "",
+      "deadline": null,
+      "days_left": null,
+      "url": "https://www.kpipa.or.kr/p/g1_2/2208"
     },
     {
       "title": "[사업공고]<지역서점 및 지역서점협동조합 확인 절차> 안내(2026년 2차)",
@@ -127,15 +145,6 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.kpipa.or.kr/p/g1_2/2195"
-    },
-    {
-      "title": "[기타공고]2026년 제3회 디지털출판 세미나 <2026 디지털출판시장 결산과 전망> 개최 안내 (2…",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2194"
     }
   ]
 }

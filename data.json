@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 06:59",
+  "updated_at": "2026-12-02 15:34",
   "total": 16,
   "programs": [
     {
@@ -30,7 +30,16 @@
       "url": "https://www.sbiz24.kr/#/extldPbanc"
     },
     {
-      "title": "[기타공고]제3회 2026 출판 데이터 마케팅 포럼 <데이터로 보는 2026 출판시장, 2027 출판…새글",
+      "title": "[기타공고]<지역서점 인증 기준 마련을 위한 의견 조사> 참여 안내",
+      "org": "한국출판문화산업진흥원(KPIPA)",
+      "source": "KPIPA",
+      "summary": "",
+      "deadline": null,
+      "days_left": null,
+      "url": "https://www.kpipa.or.kr/p/g1_2/2210"
+    },
+    {
+      "title": "[기타공고]제3회 2026 출판 데이터 마케팅 포럼 <데이터로 보는 2026 출판시장, 2027 출판…",
       "org": "한국출판문화산업진흥원(KPIPA)",
       "source": "KPIPA",
       "summary": "",
@@ -39,7 +48,7 @@
       "url": "https://www.kpipa.or.kr/p/g1_2/2209"
     },
     {
-      "title": "[기타공고]<2026 독서 격차 해소 포럼 「디지털 시대, 모두에게 닿는 독서」 > 개최 안내 및 사…새글",
+      "title": "[기타공고]<2026 독서 격차 해소 포럼 「디지털 시대, 모두에게 닿는 독서」 > 개최 안내 및 사…",
       "org": "한국출판문화산업진흥원(KPIPA)",
       "source": "KPIPA",
       "summary": "",
@@ -136,15 +145,6 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.kpipa.or.kr/p/g1_2/2198"
-    },
-    {
-      "title": "[기타공고]제2회 2026 출판 데이터 마케팅 포럼 <데이터로 움직이는 출판시장> 개최 안내(26.1…",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2195"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:34",
+  "updated_at": "2026-12-03 19:59",
   "total": 16,
   "programs": [
     {
@@ -28,6 +28,24 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.sbiz24.kr/#/extldPbanc"
+    },
+    {
+      "title": "[기타공고]「2026년 수출아카데미 네트워킹데이」 개최 안내새글",
+      "org": "한국출판문화산업진흥원(KPIPA)",
+      "source": "KPIPA",
+      "summary": "",
+      "deadline": null,
+      "days_left": null,
+      "url": "https://www.kpipa.or.kr/p/g1_2/2213"
+    },
+    {
+      "title": "[기타공고]저작권 보호 및 불법복제 대응 신고절차 설명회(3차) 참여 모집새글",
+      "org": "한국출판문화산업진흥원(KPIPA)",
+      "source": "KPIPA",
+      "summary": "",
+      "deadline": null,
+      "days_left": null,
+      "url": "https://www.kpipa.or.kr/p/g1_2/2212"
     },
     {
       "title": "[기타공고]<지역서점 인증 기준 마련을 위한 의견 조사> 참여 안내",
@@ -66,7 +84,7 @@
       "url": "https://www.kpipa.or.kr/p/g1_2/2207"
     },
     {
-      "title": "[기타공고]저작권 보호 및 불법복제 대응 신고절차 설명회 참여 모집",
+      "title": "[기타공고]저작권 보호 및 불법복제 대응 신고절차 설명회(2차) 참여 모집",
       "org": "한국출판문화산업진흥원(KPIPA)",
       "source": "KPIPA",
       "summary": "",
@@ -127,24 +145,6 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.kpipa.or.kr/p/g1_2/2200"
-    },
-    {
-      "title": "[기타공고]2026 독서경영 우수 직장 인증제 영상 공모전 공모 연장 공고(~11월 27일까지)",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2199"
-    },
-    {
-      "title": "[사업공고]2026년 권역별 선도서점 육성 사업 멘토링 프로그램 참여서점 모집 공고",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2198"
     }
   ]
 }

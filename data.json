@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 02:40",
+  "updated_at": "2026-12-08 07:31",
   "total": 16,
   "programs": [
     {
@@ -28,6 +28,15 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.sbiz24.kr/#/extldPbanc"
+    },
+    {
+      "title": "[기타공고]「2026년 글로벌 출판전문인력 양성 교육 성과보고회」 개최 안내새글",
+      "org": "한국출판문화산업진흥원(KPIPA)",
+      "source": "KPIPA",
+      "summary": "",
+      "deadline": null,
+      "days_left": null,
+      "url": "https://www.kpipa.or.kr/p/g1_2/2215"
     },
     {
       "title": "[기타공고]「2026년 수출아카데미 네트워킹데이」 개최 안내",
@@ -136,15 +145,6 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.kpipa.or.kr/p/g1_2/2201"
-    },
-    {
-      "title": "[사업공고]2027년 해외도서전 위탁도서 수출전문가 모집 공고",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2200"
     }
   ]
 }

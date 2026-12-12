@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 11:21",
-  "total": 16,
+  "updated_at": "2026-12-12 11:11",
+  "total": 15,
   "programs": [
     {
       "title": "소진공 지원사업 공고조회 및 신청",
@@ -136,15 +136,6 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.kpipa.or.kr/p/g1_2/2202"
-    },
-    {
-      "title": "[기타공고]2027년도 출판문화산업 정책연구과제 연구주제 제안 안내",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2201"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 04:18",
-  "total": 14,
+  "updated_at": "2026-12-18 00:38",
+  "total": 13,
   "programs": [
     {
       "title": "소진공 지원사업 공고조회 및 신청",
@@ -118,15 +118,6 @@
       "deadline": null,
       "days_left": null,
       "url": "https://www.kpipa.or.kr/p/g1_2/2204"
-    },
-    {
-      "title": "[사업공고]2027년 볼로냐아동도서전 참여작가 및 전시작가 모집 공고",
-      "org": "한국출판문화산업진흥원(KPIPA)",
-      "source": "KPIPA",
-      "summary": "",
-      "deadline": null,
-      "days_left": null,
-      "url": "https://www.kpipa.or.kr/p/g1_2/2203"
     }
   ]
 }
